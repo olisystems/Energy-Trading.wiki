@@ -5,4 +5,4 @@ Ethereum based programming language called solidity would be used. It is planned
 3. Merit Order based Energy Trading
 4. Stable Token
 5. Dynamic Grid Fee
-
+![Energy Trading Flowchart](Energy-Trading/Energy TRade UML-2.jpg)
