@@ -6,7 +6,7 @@ Ethereum based programming language called solidity would be used. It is planned
 4. Stable Token
 5. Dynamic Grid Fee
 
-![Energy TRade UML](Energy-Trading/Energy TRade UML-2.jpg)
+[ ![Energy TRade UML](Energy-Trading/Energy TRade UML-2.jpg)](Energy Trade UML)
 
 ![Energy Trading Cellular Approach](Energy-Trading/SLD.PNG)
 ## Agents' Detail
